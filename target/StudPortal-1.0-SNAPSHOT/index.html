@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>User Registration</title>
+
+        <link rel="stylesheet" href="newcss.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    </head>
+
+    <body>
+
+        <div class="background">
+
+            <div class="circle circle1"></div>
+            <div class="circle circle2"></div>
+
+        </div>
+
+        <div class="container">
+
+            <div class="card">
+
+                <h1>User Registration</h1>
+
+                <p>Create your account</p>
+
+                <form action="insert_Data" method="POST">
+
+                    <div class="row">
+
+                        <div class="input-box">
+
+                            <label>Full Name</label>
+
+                            <input
+                                type="text"
+                                name="fullname"
+                                placeholder="Enter your full name"
+                                required>
+
+                        </div>
+
+                        <div class="input-box">
+
+                            <label>Email</label>
+
+                            <input
+                                type="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="row">
+
+                        <div class="input-box">
+
+                            <label>Password</label>
+
+                            <input
+                                type="password"
+                                name="password"
+                                placeholder="Enter password"
+                                required>
+
+                        </div>
+
+                        <div class="input-box">
+
+                            <label>Phone Number</label>
+
+                            <input
+                                type="text"
+                                name="phone"
+                                placeholder="9876543210">
+
+                        </div>
+
+                    </div>
+
+
+                    <label class="main-label">
+                        Gender
+                    </label>
+
+                    <div class="gender-box">
+
+                        <label>
+                            <input type="radio" name="gender" value="Male">
+                            Male
+                        </label>
+
+                        <label>
+                            <input type="radio" name="gender" value="Female">
+                            Female
+                        </label>
+
+                        <label>
+                            <input type="radio" name="gender" value="Other">
+                            Other
+                        </label>
+
+                    </div>
+
+
+
+
+
+                    <div class="input-box">
+
+                        <label>Address</label>
+
+                        <textarea
+                            name="address"
+                            rows="4"
+                            placeholder="Enter your address"></textarea>
+
+                    </div>
+
+
+                    <button type="submit">
+
+                        Register Now
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </body>
+
+</html>
